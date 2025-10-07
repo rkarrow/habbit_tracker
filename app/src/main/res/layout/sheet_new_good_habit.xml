@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="NEW GOOD HABIT"
+        android:textStyle="bold"
+        android:textColor="@color/gray_700"/>
+
+    <LinearLayout
+        android:id="@+id/createCustom"
+        android:layout_width="match_parent"
+        android:layout_height="64dp"
+        android:orientation="horizontal"
+        android:layout_marginTop="12dp"
+        android:background="@drawable/bg_card"
+        android:gravity="center_vertical"
+        android:paddingStart="16dp"
+        android:paddingEnd="16dp">
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Create Custom Habit"/>
+        <ImageView
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            android:src="@drawable/ic_add_24"/>
+    </LinearLayout>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="POPULAR HABITS"
+        android:textStyle="bold"
+        android:textColor="@color/gray_700"
+        android:layout_marginTop="16dp"/>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginTop="8dp">
+
+        <LinearLayout
+            android:id="@+id/cardWalk"
+            android:layout_width="0dp"
+            android:layout_height="120dp"
+            android:layout_weight="1"
+            android:background="@color/chip_unselected_bg"
+            android:orientation="vertical"
+            android:padding="16dp">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="🚶" android:textSize="24sp"/>
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Walk" android:textStyle="bold" android:layout_marginTop="8dp"/>
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="10 km" android:textColor="@color/gray_500"/>
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/cardSwim"
+            android:layout_width="0dp"
+            android:layout_height="120dp"
+            android:layout_weight="1"
+            android:layout_marginStart="8dp"
+            android:background="@color/blue_light"
+            android:orientation="vertical"
+            android:padding="16dp">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="🏊" android:textSize="24sp"/>
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Swim" android:textStyle="bold" android:layout_marginTop="8dp"/>
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="30 min" android:textColor="@color/gray_500"/>
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/cardRead"
+            android:layout_width="0dp"
+            android:layout_height="120dp"
+            android:layout_weight="1"
+            android:layout_marginStart="8dp"
+            android:background="@color/home_bg_bottom"
+            android:orientation="vertical"
+            android:padding="16dp">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="📚" android:textSize="24sp"/>
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Read" android:textStyle="bold" android:layout_marginTop="8dp"/>
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="20 min" android:textColor="@color/gray_500"/>
+        </LinearLayout>
+    </LinearLayout>
+
+</LinearLayout>
+
+

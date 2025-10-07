@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:background="@drawable/bg_home_gradient">
+
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="220dp"
+        android:layout_marginTop="24dp">
+        <ImageView android:layout_width="56dp" android:layout_height="56dp" android:layout_gravity="start|center_vertical" android:background="@drawable/shape_circle" android:backgroundTint="@color/blue_light" android:padding="12dp" android:src="@drawable/ic_user_24"/>
+        <ImageView android:layout_width="56dp" android:layout_height="56dp" android:layout_gravity="center" android:background="@drawable/shape_circle" android:backgroundTint="@color/chip_unselected_bg" android:padding="12dp" android:src="@drawable/ic_user_24"/>
+        <ImageView android:layout_width="56dp" android:layout_height="56dp" android:layout_gravity="end|center_vertical" android:background="@drawable/shape_circle" android:backgroundTint="@color/home_bg_bottom" android:padding="12dp" android:src="@drawable/ic_user_24"/>
+    </FrameLayout>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Stay Together\nand Strong"
+        android:textColor="@android:color/white"
+        android:textStyle="bold"
+        android:textSize="32sp"
+        android:layout_marginTop="48dp"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Find friends to discuss common topics. Complete\nchallenges together."
+        android:textColor="@android:color/white"
+        android:layout_marginTop="8dp"/>
+
+    <View android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1"/>
+
+    <include layout="@layout/onboarding_common_cta"/>
+
+</LinearLayout>
+
+

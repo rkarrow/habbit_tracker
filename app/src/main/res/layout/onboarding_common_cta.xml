@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <Button
+        android:id="@+id/continueEmail"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:text="Next"
+        android:textStyle="bold"
+        android:textColor="@android:color/white"
+        android:backgroundTint="@color/blue_primary"/>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:layout_marginTop="12dp">
+        <ImageView android:layout_width="40dp" android:layout_height="40dp" android:src="@drawable/ic_brand_apple_24"/>
+        <ImageView android:layout_width="40dp" android:layout_height="40dp" android:src="@drawable/ic_brand_google_24" android:layout_marginStart="16dp"/>
+        <ImageView android:layout_width="40dp" android:layout_height="40dp" android:src="@drawable/ic_brand_facebook_24" android:layout_marginStart="16dp"/>
+    </LinearLayout>
+
+</LinearLayout>
+
+

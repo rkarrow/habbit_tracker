@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">habbit</string>
+    <string name="error_name_required">Name is required</string>
+</resources>

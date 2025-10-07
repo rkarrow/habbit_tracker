@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:background="@drawable/bg_app_gradient">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Create Account"
+        android:textStyle="bold"
+        android:textSize="20sp"
+        android:textColor="@color/gray_900"/>
+
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Choose your gender" android:textColor="@color/gray_700" android:layout_marginTop="16dp"/>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginTop="12dp">
+        <LinearLayout android:id="@+id/genderMale" android:layout_width="0dp" android:layout_height="72dp" android:layout_weight="1" android:background="@drawable/bg_card" android:gravity="center" android:orientation="vertical" android:clickable="true" android:focusable="true" android:foreground="?android:attr/selectableItemBackground">
+            <ImageView android:layout_width="24dp" android:layout_height="24dp" android:src="@drawable/ic_user_24" android:tint="@color/blue_primary"/>
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Male" android:textColor="@color/gray_900"/>
+        </LinearLayout>
+        <View android:layout_width="12dp" android:layout_height="0dp"/>
+        <LinearLayout android:id="@+id/genderFemale" android:layout_width="0dp" android:layout_height="72dp" android:layout_weight="1" android:background="@drawable/bg_card" android:gravity="center" android:orientation="vertical" android:clickable="true" android:focusable="true" android:foreground="?android:attr/selectableItemBackground">
+            <ImageView android:layout_width="24dp" android:layout_height="24dp" android:src="@drawable/ic_user_24" android:tint="@color/blue_primary"/>
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Female" android:textColor="@color/gray_900"/>
+        </LinearLayout>
+    </LinearLayout>
+
+    <View android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1"/>
+    <Button android:id="@+id/next2" android:layout_width="match_parent" android:layout_height="48dp" android:text="Next" android:textColor="@android:color/white" android:backgroundTint="@color/blue_primary" android:enabled="false"/>
+
+</LinearLayout>
+
+

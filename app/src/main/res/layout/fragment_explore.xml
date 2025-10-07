@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_app_gradient">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Explore"
+            android:textSize="28sp"
+            android:textStyle="bold"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Suggested for You"
+            android:textStyle="bold"
+            android:layout_marginTop="16dp"/>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginTop="8dp">
+            <LinearLayout android:id="@+id/suggWalk" android:layout_width="0dp" android:layout_height="100dp" android:layout_weight="1" android:background="@color/chip_unselected_bg" android:gravity="center" android:orientation="vertical" android:clickable="true" android:focusable="true" android:foreground="?android:attr/selectableItemBackground">
+                <ImageView android:layout_width="24dp" android:layout_height="24dp" android:src="@drawable/ic_walk_24"/>
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Walk"/>
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="10 km" android:textColor="@color/gray_500"/>
+            </LinearLayout>
+            <LinearLayout android:id="@+id/suggSwim" android:layout_width="0dp" android:layout_height="100dp" android:layout_weight="1" android:layout_marginStart="8dp" android:background="@color/blue_light" android:gravity="center" android:orientation="vertical" android:clickable="true" android:focusable="true" android:foreground="?android:attr/selectableItemBackground">
+                <ImageView android:layout_width="24dp" android:layout_height="24dp" android:src="@drawable/ic_swim_24"/>
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Swim"/>
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="30 min" android:textColor="@color/gray_500"/>
+            </LinearLayout>
+            <LinearLayout android:id="@+id/suggRead" android:layout_width="0dp" android:layout_height="100dp" android:layout_weight="1" android:layout_marginStart="8dp" android:background="@color/home_bg_bottom" android:gravity="center" android:orientation="vertical" android:clickable="true" android:focusable="true" android:foreground="?android:attr/selectableItemBackground">
+                <ImageView android:layout_width="24dp" android:layout_height="24dp" android:src="@drawable/ic_book_24"/>
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Read"/>
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="20 min" android:textColor="@color/gray_500"/>
+            </LinearLayout>
+        </LinearLayout>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Habit Clubs"
+            android:textStyle="bold"
+            android:layout_marginTop="16dp"/>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginTop="8dp">
+            <LinearLayout android:id="@+id/clubCats" android:layout_width="0dp" android:layout_height="80dp" android:layout_weight="1" android:background="@drawable/bg_card" android:gravity="center" android:orientation="horizontal" android:padding="12dp" android:clickable="true" android:focusable="true" android:foreground="?android:attr/selectableItemBackground">
+                <TextView android:layout_width="24dp" android:layout_height="24dp" android:text="😻" android:textSize="18sp"/>
+                <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:orientation="vertical" android:layout_marginStart="8dp">
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Cat Lovers"/>
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="462 members" android:textColor="@color/gray_500"/>
+                </LinearLayout>
+            </LinearLayout>
+            <LinearLayout android:id="@+id/clubCity" android:layout_width="0dp" android:layout_height="80dp" android:layout_weight="1" android:layout_marginStart="8dp" android:background="@drawable/bg_card" android:gravity="center" android:orientation="horizontal" android:padding="12dp" android:clickable="true" android:focusable="true" android:foreground="?android:attr/selectableItemBackground">
+                <TextView android:layout_width="24dp" android:layout_height="24dp" android:text="🏙️" android:textSize="18sp"/>
+                <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:orientation="vertical" android:layout_marginStart="8dp">
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Istanbul"/>
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="+500 members" android:textColor="@color/gray_500"/>
+                </LinearLayout>
+            </LinearLayout>
+            <LinearLayout android:id="@+id/clubRunners" android:layout_width="0dp" android:layout_height="80dp" android:layout_weight="1" android:layout_marginStart="8dp" android:background="@drawable/bg_card" android:gravity="center" android:orientation="horizontal" android:padding="12dp" android:clickable="true" android:focusable="true" android:foreground="?android:attr/selectableItemBackground">
+                <TextView android:layout_width="24dp" android:layout_height="24dp" android:text="🏃" android:textSize="18sp"/>
+                <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:orientation="vertical" android:layout_marginStart="8dp">
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Runners"/>
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="336 members" android:textColor="@color/gray_500"/>
+                </LinearLayout>
+            </LinearLayout>
+        </LinearLayout>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Challenges"
+            android:textStyle="bold"
+            android:layout_marginTop="16dp"/>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginTop="8dp">
+            <LinearLayout android:layout_width="0dp" android:layout_height="100dp" android:layout_weight="1" android:background="@drawable/bg_progress_card" android:gravity="center" android:orientation="vertical">
+                <ImageView android:layout_width="24dp" android:layout_height="24dp" android:src="@drawable/ic_clock_24"/>
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Best Runners!" android:textColor="@android:color/white"/>
+            </LinearLayout>
+            <LinearLayout android:layout_width="0dp" android:layout_height="100dp" android:layout_weight="1" android:layout_marginStart="8dp" android:background="@drawable/bg_progress_card" android:gravity="center" android:orientation="vertical">
+                <ImageView android:layout_width="24dp" android:layout_height="24dp" android:src="@drawable/ic_clock_24"/>
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Best Bikers!" android:textColor="@android:color/white"/>
+            </LinearLayout>
+        </LinearLayout>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Learning"
+            android:textStyle="bold"
+            android:layout_marginTop="16dp"/>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginTop="8dp">
+            <TextView android:layout_width="0dp" android:layout_height="100dp" android:layout_weight="1" android:background="@drawable/bg_card" android:gravity="center" android:text="Why should we drink\nwater often?" />
+            <TextView android:layout_width="0dp" android:layout_height="100dp" android:layout_weight="1" android:layout_marginStart="8dp" android:background="@drawable/bg_card" android:gravity="center" android:text="Benefits of\nregular walking" />
+        </LinearLayout>
+
+    </LinearLayout>
+
+</ScrollView>
+

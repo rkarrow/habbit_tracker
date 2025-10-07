@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:background="@drawable/bg_card"
+    android:padding="16dp"
+    android:layout_marginBottom="8dp">
+
+    <TextView
+        android:id="@+id/goalEmoji"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="🎯"
+        android:textSize="24sp"/>
+
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:orientation="vertical"
+        android:layout_marginStart="12dp">
+
+        <TextView
+            android:id="@+id/goalTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Read 50 books"
+            android:textStyle="bold"
+            android:textColor="@color/gray_900"/>
+
+        <TextView
+            android:id="@+id/goalProgress"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="5 / 50 books"
+            android:textColor="@color/gray_500"
+            android:layout_marginTop="4dp"/>
+
+        <ProgressBar
+            android:id="@+id/goalProgressBar"
+            style="?android:attr/progressBarStyleHorizontal"
+            android:layout_width="match_parent"
+            android:layout_height="4dp"
+            android:layout_marginTop="8dp"
+            android:progress="10"
+            android:max="100"/>
+
+    </LinearLayout>
+
+    <View
+        android:id="@+id/goalColorIndicator"
+        android:layout_width="4dp"
+        android:layout_height="match_parent"
+        android:backgroundTint="@color/blue_primary"/>
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginStart="8dp">
+
+        <ImageView
+            android:id="@+id/btnEditGoal"
+            android:layout_width="32dp"
+            android:layout_height="32dp"
+            android:src="@drawable/ic_edit_24"
+            android:tint="@color/gray_600"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:clickable="true"
+            android:focusable="true"
+            android:contentDescription="Edit goal"/>
+
+        <ImageView
+            android:id="@+id/btnDeleteGoal"
+            android:layout_width="32dp"
+            android:layout_height="32dp"
+            android:src="@drawable/ic_trash_24"
+            android:tint="@color/danger_red"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:clickable="true"
+            android:focusable="true"
+            android:contentDescription="Delete goal"/>
+
+    </LinearLayout>
+
+</LinearLayout>
+
+

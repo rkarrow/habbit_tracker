@@ -1,0 +1,181 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_app_gradient">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <!-- Header with back button -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_marginBottom="16dp">
+
+            <TextView
+                android:id="@+id/backButton"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="←"
+                android:textSize="24sp"
+                android:textColor="@color/gray_900"
+                android:textStyle="bold"
+                android:padding="8dp"
+                android:clickable="true"
+                android:focusable="true"
+                android:background="?attr/selectableItemBackgroundBorderless"/>
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Add Goal"
+                android:textStyle="bold"
+                android:textSize="24sp"
+                android:textColor="@color/gray_900"
+                android:gravity="center" />
+
+            <View
+                android:layout_width="40dp"
+                android:layout_height="wrap_content"/>
+
+        </LinearLayout>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="TITLE"
+            android:textStyle="bold"
+            android:textColor="@color/gray_700"
+            android:layout_marginTop="16dp"/>
+
+        <EditText
+            android:id="@+id/goalTitle"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:background="@drawable/bg_card"
+            android:padding="16dp"
+            android:hint="e.g., Read 50 books this year"
+            android:textColorHint="@color/gray_500"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="DESCRIPTION"
+            android:textStyle="bold"
+            android:textColor="@color/gray_700"
+            android:layout_marginTop="16dp"/>
+
+        <EditText
+            android:id="@+id/goalDescription"
+            android:layout_width="match_parent"
+            android:layout_height="80dp"
+            android:background="@drawable/bg_card"
+            android:padding="16dp"
+            android:hint="Optional description"
+            android:textColorHint="@color/gray_500"
+            android:gravity="top"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="TARGET"
+            android:textStyle="bold"
+            android:textColor="@color/gray_700"
+            android:layout_marginTop="16dp"/>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_card"
+            android:orientation="vertical"
+            android:padding="16dp">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical">
+                <ImageView android:id="@+id/btnTargetMinus" android:layout_width="32dp" android:layout_height="32dp" android:src="@drawable/ic_minus_24" android:tint="@color/gray_700"/>
+                <TextView android:id="@+id/txtTargetValue" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="10" android:textStyle="bold" android:gravity="center"/>
+                <ImageView android:id="@+id/btnTargetPlus" android:layout_width="32dp" android:layout_height="32dp" android:src="@drawable/ic_add_24" android:tint="@color/gray_700"/>
+            </LinearLayout>
+            <EditText
+                android:id="@+id/goalUnit"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:background="@drawable/bg_chip_unselected"
+                android:padding="12dp"
+                android:hint="books, days, hours, etc."
+                android:textColorHint="@color/gray_500"
+                android:layout_marginTop="8dp"/>
+        </LinearLayout>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="EMOJI"
+            android:textStyle="bold"
+            android:textColor="@color/gray_700"
+            android:layout_marginTop="16dp"/>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="64dp"
+            android:background="@drawable/bg_card"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:padding="16dp"
+            android:layout_marginTop="8dp">
+            <TextView android:id="@+id/goalEmoji1" android:layout_width="48dp" android:layout_height="48dp" android:gravity="center" android:textSize="24sp" android:text="🎯"/>
+            <TextView android:id="@+id/goalEmoji2" android:layout_width="48dp" android:layout_height="48dp" android:gravity="center" android:textSize="24sp" android:text="📚"/>
+            <TextView android:id="@+id/goalEmoji3" android:layout_width="48dp" android:layout_height="48dp" android:gravity="center" android:textSize="24sp" android:text="💪"/>
+            <TextView android:id="@+id/goalEmoji4" android:layout_width="48dp" android:layout_height="48dp" android:gravity="center" android:textSize="24sp" android:text="🏆"/>
+            <TextView android:id="@+id/goalEmoji5" android:layout_width="48dp" android:layout_height="48dp" android:gravity="center" android:textSize="24sp" android:text="⭐"/>
+            <TextView android:id="@+id/goalEmoji6" android:layout_width="48dp" android:layout_height="48dp" android:gravity="center" android:textSize="24sp" android:text="🚀"/>
+        </LinearLayout>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="COLOR"
+            android:textStyle="bold"
+            android:textColor="@color/gray_700"
+            android:layout_marginTop="16dp"/>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:layout_marginTop="8dp"
+            android:background="@drawable/bg_card"
+            android:gravity="center_vertical"
+            android:paddingStart="12dp"
+            android:paddingEnd="12dp">
+            <View android:id="@+id/goalColor1" android:layout_width="32dp" android:layout_height="32dp" android:background="@drawable/shape_circle" android:backgroundTint="@color/accent_blue"/>
+            <View android:layout_width="12dp" android:layout_height="0dp"/>
+            <View android:id="@+id/goalColor2" android:layout_width="32dp" android:layout_height="32dp" android:background="@drawable/shape_circle" android:backgroundTint="@color/blue_dark"/>
+            <View android:layout_width="12dp" android:layout_height="0dp"/>
+            <View android:id="@+id/goalColor3" android:layout_width="32dp" android:layout_height="32dp" android:background="@drawable/shape_circle" android:backgroundTint="@color/success_green"/>
+            <View android:layout_width="12dp" android:layout_height="0dp"/>
+            <View android:id="@+id/goalColor4" android:layout_width="32dp" android:layout_height="32dp" android:background="@drawable/shape_circle" android:backgroundTint="@color/danger_red"/>
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/saveGoal"
+            android:layout_width="match_parent"
+            android:layout_height="64dp"
+            android:text="Add Goal"
+            android:textColor="@android:color/white"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:background="@drawable/bg_primary_button"
+            android:layout_marginTop="24dp"/>
+
+    </LinearLayout>
+
+</ScrollView>
+
+
+
+

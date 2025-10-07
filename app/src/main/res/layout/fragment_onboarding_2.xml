@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:background="@drawable/bg_home_gradient">
+
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="220dp"
+        android:layout_marginTop="24dp">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_gravity="top" android:orientation="vertical" android:padding="8dp" android:background="@drawable/bg_card">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Challenges" android:textStyle="bold"/>
+            <LinearLayout android:layout_width="match_parent" android:layout_height="40dp" android:background="@drawable/bg_chip_unselected" android:gravity="center_vertical" android:paddingStart="12dp" android:paddingEnd="12dp" android:layout_marginTop="8dp">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Best Runners!" android:textColor="@color/gray_700"/>
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="2.3k joined" android:textColor="@color/gray_500" android:layout_marginStart="8dp"/>
+            </LinearLayout>
+        </LinearLayout>
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_gravity="bottom" android:orientation="vertical" android:padding="8dp" android:background="@drawable/bg_card">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Habits" android:textStyle="bold"/>
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:layout_marginTop="8dp">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="40dp" android:background="@drawable/bg_chip_unselected" android:gravity="center_vertical" android:paddingStart="12dp" android:paddingEnd="12dp">
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Drink the water"/>
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="+" android:textStyle="bold" android:layout_gravity="end" android:layout_weight="1"/>
+                </LinearLayout>
+                <View android:layout_width="match_parent" android:layout_height="8dp"/>
+                <LinearLayout android:layout_width="match_parent" android:layout_height="40dp" android:background="@drawable/bg_chip_unselected" android:gravity="center_vertical" android:paddingStart="12dp" android:paddingEnd="12dp">
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Walk"/>
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="+" android:textStyle="bold" android:layout_gravity="end" android:layout_weight="1"/>
+                </LinearLayout>
+            </LinearLayout>
+        </LinearLayout>
+    </FrameLayout>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Track\nYour Progress"
+        android:textColor="@android:color/white"
+        android:textStyle="bold"
+        android:textSize="32sp"
+        android:layout_marginTop="48dp"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Everyday you become one step closer to your goal.\nDon't give up!"
+        android:textColor="@android:color/white"
+        android:layout_marginTop="8dp"/>
+
+    <View android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1"/>
+
+    <include layout="@layout/onboarding_common_cta"/>
+
+</LinearLayout>
+
+

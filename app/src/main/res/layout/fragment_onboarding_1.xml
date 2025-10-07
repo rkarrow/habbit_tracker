@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:background="@drawable/bg_home_gradient">
+
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="220dp"
+        android:layout_marginTop="24dp">
+        <ImageView android:layout_width="64dp" android:layout_height="64dp" android:layout_gravity="start|top" android:background="@drawable/shape_circle" android:backgroundTint="@color/blue_light" android:padding="16dp" android:src="@drawable/ic_book_24"/>
+        <ImageView android:layout_width="72dp" android:layout_height="72dp" android:layout_gravity="center_horizontal|top" android:layout_marginTop="28dp" android:background="@drawable/shape_circle" android:backgroundTint="@color/home_bg_bottom" android:padding="16dp" android:src="@drawable/ic_walk_24"/>
+        <ImageView android:layout_width="56dp" android:layout_height="56dp" android:layout_gravity="end|top" android:background="@drawable/shape_circle" android:backgroundTint="@color/chip_unselected_bg" android:padding="12dp" android:src="@drawable/ic_swim_24"/>
+        <ImageView android:layout_width="64dp" android:layout_height="64dp" android:layout_gravity="start|bottom" android:background="@drawable/shape_circle" android:backgroundTint="@color/home_bg_bottom" android:padding="16dp" android:src="@drawable/ic_clock_24"/>
+        <ImageView android:layout_width="72dp" android:layout_height="72dp" android:layout_gravity="end|bottom" android:background="@drawable/shape_circle" android:backgroundTint="@color/blue_light" android:padding="16dp" android:src="@drawable/ic_trophy_24"/>
+    </FrameLayout>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Create\nGood Habits"
+        android:textColor="@android:color/white"
+        android:textStyle="bold"
+        android:textSize="32sp"
+        android:layout_marginTop="48dp"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Change your life by slowly adding new healthy habits and\nsticking to them."
+        android:textColor="@android:color/white"
+        android:layout_marginTop="8dp"/>
+
+    <View android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1"/>
+
+    <include layout="@layout/onboarding_common_cta"/>
+
+</LinearLayout>
+
+

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/homeFragment"
+        android:icon="@drawable/ic_home_24"
+        android:title="Home" />
+    <item
+        android:id="@+id/exploreFragment"
+        android:icon="@drawable/ic_compass_24"
+        android:title="Explore" />
+    <item
+        android:id="@+id/statisticsFragment"
+        android:icon="@drawable/ic_chart_24"
+        android:title="Statistics" />
+    <item
+        android:id="@+id/challengeDetailFragment"
+        android:icon="@drawable/ic_trophy_24"
+        android:title="Challenge" />
+    <item
+        android:id="@+id/profileFragment"
+        android:icon="@drawable/ic_user_24"
+        android:title="Profile" />
+    <item
+        android:id="@+id/notificationsFragment"
+        android:icon="@drawable/ic_bell_24"
+        android:title="Alerts" />
+</menu>
+
+
+

@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Base Colors -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    
+    <!-- Modern Primary Palette -->
+    <color name="primary_50">#F0F4FF</color>
+    <color name="primary_100">#E0E9FF</color>
+    <color name="primary_200">#C7D7FE</color>
+    <color name="primary_300">#A5BCFD</color>
+    <color name="primary_400">#8196FB</color>
+    <color name="primary_500">#6366F1</color>
+    <color name="primary_600">#4F46E5</color>
+    <color name="primary_700">#4338CA</color>
+    <color name="primary_800">#3730A3</color>
+    <color name="primary_900">#312E81</color>
+    
+    <!-- Legacy Support -->
+    <color name="blue_primary">#6366F1</color>
+    <color name="blue_dark">#4338CA</color>
+    <color name="blue_light">#F0F4FF</color>
+    <color name="accent_blue">#6366F1</color>
+    
+    <!-- Secondary Colors -->
+    <color name="secondary_50">#FDF4FF</color>
+    <color name="secondary_100">#FAE8FF</color>
+    <color name="secondary_500">#A855F7</color>
+    <color name="secondary_600">#9333EA</color>
+    <color name="secondary_700">#7C3AED</color>
+    
+    <!-- Accent Colors -->
+    <color name="accent_orange">#F59E0B</color>
+    <color name="accent_green">#10B981</color>
+    <color name="accent_red">#EF4444</color>
+    <color name="accent_yellow">#F59E0B</color>
+    
+    <!-- Background Gradients -->
+    <color name="bg_gradient_start">#667EEA</color>
+    <color name="bg_gradient_end">#764BA2</color>
+    <color name="home_bg_top">#F8FAFC</color>
+    <color name="home_bg_bottom">#F1F5F9</color>
+    
+    <!-- Surface Colors -->
+    <color name="surface_primary">#FFFFFF</color>
+    <color name="surface_secondary">#F8FAFC</color>
+    <color name="surface_tertiary">#F1F5F9</color>
+    <color name="surface_glass">#FFFFFF</color>
+    
+    <!-- Modern Gray Scale -->
+    <color name="gray_50">#F8FAFC</color>
+    <color name="gray_100">#F1F5F9</color>
+    <color name="gray_200">#E2E8F0</color>
+    <color name="gray_300">#CBD5E1</color>
+    <color name="gray_400">#94A3B8</color>
+    <color name="gray_500">#64748B</color>
+    <color name="gray_600">#475569</color>
+    <color name="gray_700">#334155</color>
+    <color name="gray_800">#1E293B</color>
+    <color name="gray_900">#0F172A</color>
+    
+    <!-- Legacy Gray Support -->
+    <color name="gray_700">#475569</color>
+    <color name="gray_600">#64748B</color>
+    <color name="gray_500">#94A3B8</color>
+    <color name="gray_300">#CBD5E1</color>
+    <color name="gray_200">#E2E8F0</color>
+    
+    <!-- Status Colors -->
+    <color name="success_50">#ECFDF5</color>
+    <color name="success_500">#10B981</color>
+    <color name="success_600">#059669</color>
+    <color name="warning_50">#FFFBEB</color>
+    <color name="warning_500">#F59E0B</color>
+    <color name="warning_600">#D97706</color>
+    <color name="error_50">#FEF2F2</color>
+    <color name="error_500">#EF4444</color>
+    <color name="error_600">#DC2626</color>
+    
+    <!-- Legacy Status Support -->
+    <color name="success_green">#10B981</color>
+    <color name="warning_yellow">#F59E0B</color>
+    <color name="danger_red">#EF4444</color>
+    <color name="red_500">#EF4444</color>
+    
+    <!-- Interactive Elements -->
+    <color name="chip_unselected_bg">#F1F5F9</color>
+    <color name="chip_selected_bg">#6366F1</color>
+    <color name="chip_selected_border">#6366F1</color>
+    
+    <!-- Progress and Cards -->
+    <color name="progress_card_start">#667EEA</color>
+    <color name="progress_card_end">#764BA2</color>
+    
+    <!-- Glass Effect -->
+    <color name="glass_overlay">#1AFFFFFF</color>
+    <color name="glass_border">#33FFFFFF</color>
+    
+    <!-- Text Colors -->
+    <color name="text_primary">#0F172A</color>
+    <color name="text_secondary">#64748B</color>
+    <color name="text_tertiary">#94A3B8</color>
+    <color name="text_inverse">#FFFFFF</color>
+</resources>

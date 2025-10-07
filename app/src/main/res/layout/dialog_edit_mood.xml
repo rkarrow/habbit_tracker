@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:background="@drawable/bg_card"
+    android:padding="24dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Edit Mood"
+        android:textStyle="bold"
+        android:textColor="@color/gray_900"
+        android:textSize="20sp"
+        android:layout_marginBottom="8dp" />
+
+    <TextView
+        android:id="@+id/currentMoodText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Current mood: 😊"
+        android:textColor="@color/gray_600"
+        android:textSize="14sp"
+        android:layout_marginBottom="16dp" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Select a new mood:"
+        android:textColor="@color/gray_700"
+        android:textSize="16sp"
+        android:layout_marginBottom="12dp" />
+
+    <GridLayout
+        android:id="@+id/emojiGrid"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:columnCount="6"
+        android:rowCount="4">
+
+        <!-- Emoji options will be added dynamically -->
+
+    </GridLayout>
+
+</LinearLayout>
+
+

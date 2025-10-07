@@ -1,0 +1,323 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_app_gradient">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <!-- Header with back button -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_marginBottom="16dp">
+
+            <TextView
+                android:id="@+id/backButton"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="←"
+                android:textSize="24sp"
+                android:textColor="@color/gray_900"
+                android:textStyle="bold"
+                android:padding="8dp"
+                android:clickable="true"
+                android:focusable="true"
+                android:background="?attr/selectableItemBackgroundBorderless"/>
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Create Custom Habit"
+                android:textStyle="bold"
+                android:textSize="24sp"
+                android:textColor="@color/gray_900"
+                android:gravity="center" />
+
+            <View
+                android:layout_width="40dp"
+                android:layout_height="wrap_content"/>
+
+        </LinearLayout>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="NAME"
+            android:textStyle="bold"
+            android:textColor="@color/gray_700"
+            android:layout_marginTop="16dp"/>
+
+        <EditText
+            android:id="@+id/name"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:background="@drawable/bg_card"
+            android:padding="16dp"
+            android:hint="Walk"
+            android:textColorHint="@color/gray_500"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="ICON AND COLOR"
+            android:textStyle="bold"
+            android:textColor="@color/gray_700"
+            android:layout_marginTop="16dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="SELECTED:"
+            android:textColor="@color/gray_500"
+            android:layout_marginTop="8dp"/>
+
+        <LinearLayout
+            android:id="@+id/selectedPreview"
+            android:layout_width="match_parent"
+            android:layout_height="64dp"
+            android:background="@drawable/bg_card"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:padding="16dp"
+            android:layout_marginTop="8dp">
+            <ImageView 
+                android:id="@+id/selectedIconPreview" 
+                android:layout_width="32dp" 
+                android:layout_height="32dp" 
+                android:src="@drawable/ic_walk_24" 
+                android:tint="@color/blue_primary"/>
+            <View android:layout_width="12dp" android:layout_height="0dp"/>
+            <View 
+                android:id="@+id/selectedColorPreview" 
+                android:layout_width="24dp" 
+                android:layout_height="24dp" 
+                android:background="@drawable/shape_circle" 
+                android:backgroundTint="@color/accent_blue"/>
+            <View android:layout_width="12dp" android:layout_height="0dp"/>
+            <TextView 
+                android:id="@+id/selectedEmojiPreview" 
+                android:layout_width="wrap_content" 
+                android:layout_height="wrap_content" 
+                android:text="😊" 
+                android:textSize="20sp"/>
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+            <LinearLayout
+                android:id="@+id/iconRow"
+                android:layout_width="match_parent"
+                android:layout_height="72dp"
+                android:background="@drawable/bg_card"
+                android:gravity="center_vertical"
+                android:padding="12dp">
+                <ImageView android:id="@+id/icon_walk" android:layout_width="40dp" android:layout_height="40dp" android:src="@drawable/ic_walk_24" android:tint="@color/blue_primary"/>
+                <View android:layout_width="12dp" android:layout_height="0dp"/>
+                <ImageView android:id="@+id/icon_book" android:layout_width="40dp" android:layout_height="40dp" android:src="@drawable/ic_book_24" android:tint="@color/blue_primary"/>
+                <View android:layout_width="12dp" android:layout_height="0dp"/>
+                <ImageView android:id="@+id/icon_swim" android:layout_width="40dp" android:layout_height="40dp" android:src="@drawable/ic_swim_24" android:tint="@color/blue_primary"/>
+                <View android:layout_width="12dp" android:layout_height="0dp"/>
+                <ImageView android:id="@+id/icon_chart" android:layout_width="40dp" android:layout_height="40dp" android:src="@drawable/ic_chart_24" android:tint="@color/blue_primary"/>
+                <View android:layout_width="12dp" android:layout_height="0dp"/>
+                <ImageView android:id="@+id/icon_trophy" android:layout_width="40dp" android:layout_height="40dp" android:src="@drawable/ic_trophy_24" android:tint="@color/blue_primary"/>
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/colorRow"
+                android:layout_width="match_parent"
+                android:layout_height="56dp"
+                android:layout_marginTop="8dp"
+                android:background="@drawable/bg_card"
+                android:gravity="center_vertical"
+                android:paddingStart="12dp"
+                android:paddingEnd="12dp">
+                <View android:id="@+id/color1" android:layout_width="32dp" android:layout_height="32dp" android:background="@drawable/shape_circle" android:backgroundTint="@color/accent_blue"/>
+                <View android:layout_width="12dp" android:layout_height="0dp"/>
+                <View android:id="@+id/color2" android:layout_width="32dp" android:layout_height="32dp" android:background="@drawable/shape_circle" android:backgroundTint="@color/blue_dark"/>
+                <View android:layout_width="12dp" android:layout_height="0dp"/>
+                <View android:id="@+id/color3" android:layout_width="32dp" android:layout_height="32dp" android:background="@drawable/shape_circle" android:backgroundTint="@color/success_green"/>
+                <View android:layout_width="12dp" android:layout_height="0dp"/>
+                <View android:id="@+id/color4" android:layout_width="32dp" android:layout_height="32dp" android:background="@drawable/shape_circle" android:backgroundTint="@color/danger_red"/>
+            </LinearLayout>
+        </LinearLayout>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="EMOJI"
+            android:textStyle="bold"
+            android:textColor="@color/gray_700"
+            android:layout_marginTop="16dp"/>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="64dp"
+            android:background="@drawable/bg_card"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:padding="16dp"
+            android:layout_marginTop="8dp">
+            <TextView android:id="@+id/emoji1" android:layout_width="48dp" android:layout_height="48dp" android:gravity="center" android:textSize="24sp" android:text="😊"/>
+            <TextView android:id="@+id/emoji2" android:layout_width="48dp" android:layout_height="48dp" android:gravity="center" android:textSize="24sp" android:text="🏃"/>
+            <TextView android:id="@+id/emoji3" android:layout_width="48dp" android:layout_height="48dp" android:gravity="center" android:textSize="24sp" android:text="📚"/>
+            <TextView android:id="@+id/emoji4" android:layout_width="48dp" android:layout_height="48dp" android:gravity="center" android:textSize="24sp" android:text="💪"/>
+            <TextView android:id="@+id/emoji5" android:layout_width="48dp" android:layout_height="48dp" android:gravity="center" android:textSize="24sp" android:text="🎯"/>
+            <TextView android:id="@+id/emoji6" android:layout_width="48dp" android:layout_height="48dp" android:gravity="center" android:textSize="24sp" android:text="🚭"/>
+        </LinearLayout>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="GOAL"
+            android:textStyle="bold"
+            android:textColor="@color/gray_700"
+            android:layout_marginTop="16dp"/>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_card"
+            android:orientation="vertical"
+            android:padding="16dp">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical">
+                <ImageView android:id="@+id/btnGoalMinus" android:layout_width="32dp" android:layout_height="32dp" android:src="@drawable/ic_minus_24" android:tint="@color/gray_700"/>
+                <TextView android:id="@+id/txtGoalValue" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="1 times" android:textStyle="bold" android:gravity="center"/>
+                <ImageView android:id="@+id/btnGoalPlus" android:layout_width="32dp" android:layout_height="32dp" android:src="@drawable/ic_add_24" android:tint="@color/gray_700"/>
+            </LinearLayout>
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="or more per day" android:textColor="@color/gray_500"/>
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:background="@drawable/bg_chip_unselected"
+                android:gravity="center_vertical"
+                android:paddingStart="12dp"
+                android:paddingEnd="12dp"
+                android:layout_marginTop="8dp">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Daily"/>
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Every day" android:layout_marginStart="24dp"/>
+            </LinearLayout>
+        </LinearLayout>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="REMINDERS"
+            android:textStyle="bold"
+            android:textColor="@color/gray_700"
+            android:layout_marginTop="16dp"/>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_card"
+            android:orientation="vertical"
+            android:padding="16dp">
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Remember to set off time for a workout today."/>
+            <LinearLayout
+                android:id="@+id/remindersList"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:layout_marginTop="8dp"/>
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:orientation="horizontal"
+                android:layout_marginTop="8dp"
+                android:background="@drawable/bg_chip_unselected"
+                android:gravity="center_vertical"
+                android:paddingStart="12dp"
+                android:paddingEnd="12dp">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="09:30"/>
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Every day" android:layout_marginStart="24dp"/>
+            </LinearLayout>
+            <TextView
+                android:id="@+id/addReminder"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:gravity="center"
+                android:text="Add Reminder"
+                android:background="@drawable/bg_chip_unselected"
+                android:layout_marginTop="8dp"/>
+        </LinearLayout>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="START DATE"
+            android:textStyle="bold"
+            android:textColor="@color/gray_700"
+            android:layout_marginTop="16dp"/>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:background="@drawable/bg_card"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:padding="16dp"
+            android:layout_marginTop="8dp">
+            <ImageView android:layout_width="24dp" android:layout_height="24dp" android:src="@drawable/ic_clock_24" android:tint="@color/gray_700"/>
+            <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Today" android:layout_marginStart="12dp"/>
+            <TextView 
+                android:id="@+id/startDateText" 
+                android:layout_width="wrap_content" 
+                android:layout_height="wrap_content" 
+                android:text="Select Date" 
+                android:textColor="@color/blue_primary"/>
+        </LinearLayout>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="HABIT TYPE"
+            android:textStyle="bold"
+            android:textColor="@color/gray_700"
+            android:layout_marginTop="16dp"/>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:background="@drawable/bg_chip_unselected"
+            android:gravity="center_vertical"
+            android:padding="4dp">
+            <TextView android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:gravity="center" android:text="Build" android:background="@drawable/bg_chip_selected"/>
+            <TextView android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:gravity="center" android:text="Quit"/>
+        </LinearLayout>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="LOCATION"
+            android:textStyle="bold"
+            android:textColor="@color/gray_700"
+            android:layout_marginTop="16dp"/>
+
+        <TextView
+            android:id="@+id/save"
+            android:layout_width="match_parent"
+            android:layout_height="64dp"
+            android:text="Add Habit"
+            android:textColor="@android:color/white"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:background="@drawable/bg_primary_button"
+            android:layout_marginTop="12dp"
+            android:layout_marginBottom="32dp"/>
+
+    </LinearLayout>
+
+</ScrollView>
+
+
+

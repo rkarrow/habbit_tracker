@@ -1,0 +1,278 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/splashFragment">
+    <fragment
+        android:id="@+id/splashFragment"
+        android:name="com.example.habbit.ui.SplashFragment"
+        android:label="Splash" >
+        <action
+            android:id="@+id/action_splash_to_onboarding1"
+            app:destination="@id/onboarding1Fragment" />
+        <action
+            android:id="@+id/action_splash_to_home"
+            app:destination="@id/homeFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/onboarding1Fragment"
+        android:name="com.example.habbit.ui.Onboarding1Fragment"
+        android:label="Onboarding 1" >
+        <action
+            android:id="@+id/action_onb1_to_onb2"
+            app:destination="@id/onboarding2Fragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/onboarding2Fragment"
+        android:name="com.example.habbit.ui.Onboarding2Fragment"
+        android:label="Onboarding 2" >
+        <action
+            android:id="@+id/action_onb2_to_onb3"
+            app:destination="@id/onboarding3Fragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/onboarding3Fragment"
+        android:name="com.example.habbit.ui.Onboarding3Fragment"
+        android:label="Onboarding 3" >
+        <action
+            android:id="@+id/action_onb3_to_home"
+            app:destination="@id/homeFragment" />
+        <action
+            android:id="@+id/action_onb_to_email"
+            app:destination="@id/loginEmailFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/loginEmailFragment"
+        android:name="com.example.habbit.ui.EmailLoginFragment"
+        android:label="Email Login" >
+        <action
+            android:id="@+id/action_email_to_ca1"
+            app:destination="@id/createAccount1Fragment" />
+        <action
+            android:id="@+id/action_email_to_signup"
+            app:destination="@id/signupFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/signupFragment"
+        android:name="com.example.habbit.ui.SignupFragment"
+        android:label="Sign Up" />
+
+    <fragment
+        android:id="@+id/createAccount1Fragment"
+        android:name="com.example.habbit.ui.CreateAccount1Fragment"
+        android:label="Create Account 1" >
+        <action android:id="@+id/action_ca1_to_ca2" app:destination="@id/createAccount2Fragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/createAccount2Fragment"
+        android:name="com.example.habbit.ui.CreateAccount2Fragment"
+        android:label="Create Account 2" >
+        <action android:id="@+id/action_ca2_to_ca3" app:destination="@id/createAccount3Fragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/createAccount3Fragment"
+        android:name="com.example.habbit.ui.CreateAccount3Fragment"
+        android:label="Create Account 3" />
+
+    <fragment
+        android:id="@+id/homeFragment"
+        android:name="com.example.habbit.ui.HomeFragment"
+        android:label="Home" >
+        <action
+            android:id="@+id/action_home_to_add"
+            app:destination="@id/addHabitFragment" />
+        <action
+            android:id="@+id/action_home_to_create_custom_habit"
+            app:destination="@id/createCustomHabitFragment" />
+        <action
+            android:id="@+id/action_home_to_add_goal"
+            app:destination="@id/addGoalFragment" />
+        <action
+            android:id="@+id/action_home_to_challenge"
+            app:destination="@id/challengeDetailFragment" />
+        <action
+            android:id="@+id/action_home_to_explore"
+            app:destination="@id/exploreFragment" />
+        <action
+            android:id="@+id/action_home_to_statistics"
+            app:destination="@id/statisticsFragment" />
+        <action
+            android:id="@+id/action_home_to_profile"
+            app:destination="@id/profileFragment" />
+        <action
+            android:id="@+id/action_home_to_notifications"
+            app:destination="@id/notificationsFragment" />
+        <action
+            android:id="@+id/action_home_to_emoji_tracking"
+            app:destination="@id/emojiTrackingFragment" />
+        <action
+            android:id="@+id/action_home_to_mood_analytics"
+            app:destination="@id/moodAnalyticsFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/addHabitFragment"
+        android:name="com.example.habbit.ui.AddHabitFragment"
+        android:label="Add Habit" />
+
+    <fragment
+        android:id="@+id/challengeDetailFragment"
+        android:name="com.example.habbit.ui.ChallengeDetailFragment"
+        android:label="Challenge" >
+        <action
+            android:id="@+id/action_challenge_to_home"
+            app:destination="@id/homeFragment" />
+        <action
+            android:id="@+id/action_challenge_to_explore"
+            app:destination="@id/exploreFragment" />
+        <action
+            android:id="@+id/action_challenge_to_statistics"
+            app:destination="@id/statisticsFragment" />
+        <action
+            android:id="@+id/action_challenge_to_profile"
+            app:destination="@id/profileFragment" />
+        <action
+            android:id="@+id/action_challenge_to_notifications"
+            app:destination="@id/notificationsFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/createCustomHabitFragment"
+        android:name="com.example.habbit.ui.CreateCustomHabitFragment"
+        android:label="Create Custom Habit" />
+
+    <fragment
+        android:id="@+id/exploreFragment"
+        android:name="com.example.habbit.ui.ExploreFragment"
+        android:label="Explore" >
+        <action
+            android:id="@+id/action_explore_to_home"
+            app:destination="@id/homeFragment" />
+        <action
+            android:id="@+id/action_explore_to_statistics"
+            app:destination="@id/statisticsFragment" />
+        <action
+            android:id="@+id/action_explore_to_profile"
+            app:destination="@id/profileFragment" />
+        <action
+            android:id="@+id/action_explore_to_notifications"
+            app:destination="@id/notificationsFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/activityFragment"
+        android:name="com.example.habbit.ui.ActivityFragment"
+        android:label="Activity" >
+        <action
+            android:id="@+id/action_activity_to_leaderboard"
+            app:destination="@id/leaderboardFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/leaderboardFragment"
+        android:name="com.example.habbit.ui.LeaderboardFragment"
+        android:label="Leaderboard" />
+
+    <fragment
+        android:id="@+id/profileFragment"
+        android:name="com.example.habbit.ui.ProfileFragment"
+        android:label="Profile" >
+        <action
+            android:id="@+id/action_profile_to_settings"
+            app:destination="@id/settingsFragment" />
+        <action
+            android:id="@+id/action_profile_to_home"
+            app:destination="@id/homeFragment" />
+        <action
+            android:id="@+id/action_profile_to_explore"
+            app:destination="@id/exploreFragment" />
+        <action
+            android:id="@+id/action_profile_to_statistics"
+            app:destination="@id/statisticsFragment" />
+        <action
+            android:id="@+id/action_profile_to_notifications"
+            app:destination="@id/notificationsFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/settingsFragment"
+        android:name="com.example.habbit.ui.SettingsFragment"
+        android:label="Settings" />
+
+    <fragment
+        android:id="@+id/notificationsFragment"
+        android:name="com.example.habbit.ui.NotificationsFragment"
+        android:label="Notifications" >
+        <action
+            android:id="@+id/action_notifications_to_home"
+            app:destination="@id/homeFragment" />
+        <action
+            android:id="@+id/action_notifications_to_explore"
+            app:destination="@id/exploreFragment" />
+        <action
+            android:id="@+id/action_notifications_to_statistics"
+            app:destination="@id/statisticsFragment" />
+        <action
+            android:id="@+id/action_notifications_to_profile"
+            app:destination="@id/profileFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/addGoalFragment"
+        android:name="com.example.habbit.ui.AddGoalFragment"
+        android:label="Add Goal" />
+
+    <fragment
+        android:id="@+id/habitDetailsFragment"
+        android:name="com.example.habbit.ui.HabitDetailsFragment"
+        android:label="Habit Details" />
+
+    <fragment
+        android:id="@+id/statisticsFragment"
+        android:name="com.example.habbit.ui.StatisticsFragment"
+        android:label="Statistics" >
+        <action
+            android:id="@+id/action_statistics_to_home"
+            app:destination="@id/homeFragment" />
+        <action
+            android:id="@+id/action_statistics_to_explore"
+            app:destination="@id/exploreFragment" />
+        <action
+            android:id="@+id/action_statistics_to_profile"
+            app:destination="@id/profileFragment" />
+        <action
+            android:id="@+id/action_statistics_to_notifications"
+            app:destination="@id/notificationsFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/habitReminderFragment"
+        android:name="com.example.habbit.ui.HabitReminderFragment"
+        android:label="Set Reminder" />
+
+    <fragment
+        android:id="@+id/calendarViewFragment"
+        android:name="com.example.habbit.ui.CalendarViewFragment"
+        android:label="Calendar View" />
+
+    <fragment
+        android:id="@+id/emojiTrackingFragment"
+        android:name="com.example.habbit.ui.EmojiTrackingFragment"
+        android:label="Mood Tracking" />
+
+    <fragment
+        android:id="@+id/moodAnalyticsFragment"
+        android:name="com.example.habbit.ui.MoodAnalyticsFragment"
+        android:label="Mood Analytics" />
+
+</navigation>
+
+
+
